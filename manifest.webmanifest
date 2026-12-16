@@ -5,7 +5,6 @@
   "start_url": "/insta-planner/",
   "scope": "/insta-planner/",
   "display": "standalone",
-  "orientation": "portrait",
   "background_color": "#eef8ff",
   "theme_color": "#ccecff",
   "lang": "ko",
