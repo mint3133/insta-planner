@@ -183,7 +183,11 @@ assert old_ask in html, 'index.html: prompt: 링크를 찾지 못했습니다'
 html = html.replace(old_ask, '<a class="ask" id="askJelly" href="prompt:밤밤즈 인스타 플래너에서 내가 고친 내용 확인하고 일정 맞춰 줘!">', 1)
 
 # ---- (3-4) body 끝: 서비스 워커 등록 + 단독 앱에서 prompt: 안내 ----
-tail = '''<script>
+tail = '''<style>
+/* 단독 앱 안내 문구는 길어서 토스트가 두 줄로 접히게 (앱 기본 토스트는 짧아 그대로) */
+#toast { white-space: normal; border-radius: 16px; line-height: 1.35; }
+</style>
+<script>
 /* PWA: 서비스 워커 등록 — 안드로이드 Chrome '앱 설치' 조건 + 오프라인 폴백 */
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', function () {
