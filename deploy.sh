@@ -185,7 +185,7 @@ html = html.replace(old_ask, '<a class="ask" id="askJelly" href="prompt:밤밤�
 # ---- (3-4) body 끝: 서비스 워커 등록 + 단독 앱에서 prompt: 안내 ----
 tail = '''<style>
 /* 단독 앱 안내 문구는 길어서 토스트가 두 줄로 접히게 (앱 기본 토스트는 짧아 그대로) */
-#toast { white-space: normal; border-radius: 16px; line-height: 1.35; }
+#toast { white-space: normal; border-radius: 16px; line-height: 1.35; width: max-content; }
 </style>
 <script>
 /* PWA: 서비스 워커 등록 — 안드로이드 Chrome '앱 설치' 조건 + 오프라인 폴백 */
