@@ -1,0 +1,17 @@
+{
+  "id": "/insta-planner/",
+  "name": "밤밤즈 인스타 플래너",
+  "short_name": "인스타 플래너",
+  "start_url": "/insta-planner/",
+  "scope": "/insta-planner/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eef8ff",
+  "theme_color": "#ccecff",
+  "lang": "ko",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
